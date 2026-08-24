@@ -1,0 +1,31 @@
+:root {
+  --ink: #10110f;
+  --ink-soft: #5c5e58;
+  --paper: #f1ede3;
+  --paper-bright: #fffdf7;
+  --cyan: #35c7c8;
+  --yellow: #f0bd39;
+  --red: #ee5a52;
+  --blue: #4f82e9;
+  --lime: #b8ed46;
+  --display: 'Space Grotesk Variable', sans-serif;
+  --body: 'Manrope Variable', sans-serif;
+  --mono: 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; letter-spacing: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; font: inherit; }
+button:focus-visible, a:focus-visible, video:focus-visible { outline: 3px solid #087c7d; outline-offset: 3px; }
+img, video { display: block; max-width: 100%; }
+p { margin: 0; }
+::selection { background: var(--yellow); color: var(--ink); }
